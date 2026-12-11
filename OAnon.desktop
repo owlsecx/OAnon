@@ -1,0 +1,14 @@
+#!/usr/bin/env xdg-open
+
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=OAnon
+GenericName=Link OAnon
+Comment=anonymous and secure internet browsing — Tor, kill switch, leak test
+Exec=OAnon
+Icon=/usr/share/icons/Owl.png
+Terminal=false
+Categories=OCore;
+Keywords=OAnon;owlsec;security;forensics;tor;privacy;anonymity;
+StartupNotify=true

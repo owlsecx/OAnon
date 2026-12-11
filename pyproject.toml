@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "oanon"
+version = "2.0"
+description = "Privacy & anonymity control center — private Tor with bridges and exit selection, hardened browser, system-wide Tor with an nftables kill switch, MAC/hostname randomisation, circuit monitor and leak test"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "GPL-3.0" }
+authors = [{ name = "khaled.s.haddad" }]
+keywords = ["tor", "anonymity", "privacy", "kill-switch", "nftables", "bridges", "owlsec"]
+classifiers = [
+    "Environment :: X11 Applications",
+    "Environment :: Console",
+    "Intended Audience :: End Users/Desktop",
+    "License :: OSI Approved :: GNU General Public License v3 (GPLv3)",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Topic :: Security",
+    "Topic :: Internet :: Proxy Servers",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://owlsec.org"
+
+[project.scripts]
+OAnon = "oanon.entry_point:main"
+
+[tool.setuptools]
+packages = ["oanon", "oanon.gui"]
