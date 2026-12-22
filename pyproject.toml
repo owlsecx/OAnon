@@ -8,7 +8,7 @@ version = "2.0"
 description = "Privacy & anonymity control center — private Tor with bridges and exit selection, hardened browser, system-wide Tor with an nftables kill switch, MAC/hostname randomisation, circuit monitor and leak test"
 readme = "README.md"
 requires-python = ">=3.8"
-license = { text = "GPL-3.0" }
+license = { text = "GPL-3.0-only" }
 authors = [{ name = "khaled.s.haddad" }]
 keywords = ["tor", "anonymity", "privacy", "kill-switch", "nftables", "bridges", "owlsec"]
 classifiers = [
