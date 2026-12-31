@@ -6,13 +6,13 @@
 # DEVELOPER : khaled.s.haddad
 # WEBSITE   : https://owlsec.org
 # YEAR      : 2026
-# VERSION   : v2.0 PRO
+# VERSION   : v2.0.0 PRO
 # LICENSE   : GPL-3.0
 # ============================================================
 
 # Package metadata.
 
-__version__ = "2.0"
+__version__ = "2.0.0"
 __author__  = "khaled.s.haddad"
 __website__ = "owlsec.org"
 __license__ = "GPL-3.0"

@@ -6,7 +6,7 @@
 # DEVELOPER : khaled.s.haddad
 # WEBSITE   : https://owlsec.org
 # YEAR      : 2026
-# VERSION   : v2.0 PRO
+# VERSION   : v2.0.0 PRO
 # LICENSE   : GPL-3.0
 # ============================================================
 
@@ -16,6 +16,7 @@
 from __future__ import annotations
 
 import queue
+import signal
 import threading
 import time
 import tkinter as tk
@@ -899,6 +900,22 @@ class OAnonApp(tk.Tk):
 
 
 def run() -> int:
-    app = OAnonApp()
+    try:
+        app = OAnonApp()
+    except tk.TclError as e:
+        raise SystemExit(f"OAnon: cannot open the window, a desktop session is required ({e}). "
+                         "The command line works without one: OAnon --help")
+    pressed = []
+    signal.signal(signal.SIGINT, lambda *_: pressed.append(1))
+
+    def look():
+        if not pressed:
+            app.after(250, look)
+            return
+        app.report_callback_exception = lambda *_: None     # an open dialog ends with the window
+        app.engine.shutdown()
+        app.destroy()
+
+    look()
     app.mainloop()
     return 0

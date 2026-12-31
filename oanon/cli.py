@@ -6,7 +6,7 @@
 # DEVELOPER : khaled.s.haddad
 # WEBSITE   : https://owlsec.org
 # YEAR      : 2026
-# VERSION   : v2.0 PRO
+# VERSION   : v2.0.0 PRO
 # LICENSE   : GPL-3.0
 # ============================================================
 
@@ -407,5 +407,5 @@ def main(argv=None) -> int:
     except (EngineError, privileged.PrivError, ValueError, KeyError, OSError) as e:
         _err(e)
         return 1
-    except KeyboardInterrupt:
+    except (KeyboardInterrupt, EOFError):
         return 130

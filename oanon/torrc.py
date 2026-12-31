@@ -6,7 +6,7 @@
 # DEVELOPER : khaled.s.haddad
 # WEBSITE   : https://owlsec.org
 # YEAR      : 2026
-# VERSION   : v2.0 PRO
+# VERSION   : v2.0.0 PRO
 # LICENSE   : GPL-3.0
 # ============================================================
 

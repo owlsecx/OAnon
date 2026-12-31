@@ -4,7 +4,7 @@
 Type=Application
 Version=1.0
 Name=OAnon
-GenericName=Link OAnon
+GenericName=Privacy & Anonymity Control Center
 Comment=anonymous and secure internet browsing — Tor, kill switch, leak test
 Exec=OAnon
 Icon=/usr/share/icons/Owl.png
